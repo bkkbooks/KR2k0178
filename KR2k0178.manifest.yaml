@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2k0178/v1
 canonical_location: https://kanripo.org/bkk/KR2k0178/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 湘中記一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2k0178_001.yaml, hash: 'sha256:d717d5a7582a3c610a10024d95d706919c2f10b026e55aade7be2188e6529a09'}
+  - {seq: 1, filename: KR2k0178_001.yaml, hash: 'sha256:7fd9ddc981e0cf230b1fc6ae05d703133e19c1efaab1454b6e06bd968da9372e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2k0178_001.markers.yaml, hash: 'sha256:1841dc8b1781e34233d2239b60d150e38679dddc3bb2db39af80a7cacfefb73d'}
+  - {seq: 1, role: markers, filename: assets/KR2k0178_001.markers.yaml, hash: 'sha256:9981cdb0aed62fd0e0f0cd228cf77df365d30ffd8e17fa79db04b1ae7c21e036'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 庾仲雍湘中記
   type: section
   level: 1
-hash: sha256:81d889e0a72c339339b4eb1bfd4a658f0601e742ac2a02c7ae917a78b697d76a
+hash: sha256:381196e883d433096e5f82d14b2388bb0a94f5a27a9d619906eff75b55e51704
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
